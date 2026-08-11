@@ -1,5 +1,5 @@
 "use strict";
-
+console.log("temporary debug");
 const express = require("express");
 const favicon = require("serve-favicon");
 const bodyParser = require("body-parser");
